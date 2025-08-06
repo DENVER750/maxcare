@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaxCare Healthcare - Quality Medical Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        }
+                    },
+                    borderRadius: {
+                        'rp': '1.5rem 0 1.5rem 0',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-primary-700 to-primary-900 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-heartbeat text-3xl text-primary-300"></i>
+                    <h1 class="text-2xl font-bold">Max<span class="text-primary-300">Care</span></h1>
+                </div>
+
+                <nav class="hidden md:block">
+                    <ul class="flex space-x-8">
+                        <li><a href="#" class="hover:text-primary-300 font-medium">Home</a></li>
+                        <li><a href="#services" class="hover:text-primary-300 font-medium">Services</a></li>
+                        <li><a href="#doctors" class="hover:text-primary-300 font-medium">Doctors</a></li>
+                        <li><a href="#facilities" class="hover:text-primary-300 font-medium">Facilities</a></li>
+                        <li><a href="#about" class="hover:text-primary-300 font-medium">About</a></li>
+                        <li><a href="#footer" class="hover:text-primary-300 font-medium">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <button class="md:hidden text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-primary-600 text-white">
+        <div class="container mx-auto px-4 py-16 md:py-24 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Your Health Is Our <span class="text-primary-200">Top
+                        Priority</span></h2>
+                <p class="text-xl mb-8 text-primary-100">Compassionate care combined with cutting-edge technology for
+                    better health outcomes.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#"
+                        class="bg-white text-primary-700 px-6 py-3 rounded-rp font-bold hover:bg-primary-100 transition duration-300 text-center">Book
+                        Appointment</a>
+                    <a href="#"
+                        class="border-2 border-white text-white px-6 py-3 rounded-rp font-bold hover:bg-white hover:text-primary-700 transition duration-300 text-center">Our
+                        Services</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <img src="heroimage.jpeg" alt="Doctor with patient" class="rounded-rp shadow-2xl max-w-md w-full">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 bg-white" id="services">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary-800 mb-4">Our <span class="text-primary-500">Services</span>
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">We offer comprehensive healthcare services to meet all your
+                    medical needs with excellence and compassion.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div
+                    class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500 shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-primary-600 mb-4">
+                        <i class="fas fa-procedures text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-800 mb-3">Emergency Care</h3>
+                    <p class="text-gray-600 mb-4">24/7 emergency services with state-of-the-art facilities and expert
+                        medical staff.</p>
+                    <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div
+                    class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500 shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-primary-600 mb-4">
+                        <i class="fas fa-stethoscope text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-800 mb-3">Primary Care</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive primary care services for all ages with personalized
+                        treatment plans.</p>
+                    <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div
+                    class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500 shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-primary-600 mb-4">
+                        <i class="fas fa-heartbeat text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-800 mb-3">Cardiology</h3>
+                    <p class="text-gray-600 mb-4">Advanced cardiac care with cutting-edge diagnostic tools and treatment
+                        options.</p>
+                    <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 4 - Immigration Tests -->
+                <div
+                    class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500 shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-primary-600 mb-4">
+                        <i class="fas fa-passport text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-800 mb-3">Immigration Tests</h3>
+                    <p class="text-gray-600 mb-4">Comprehensive medical examinations required for visa and immigration
+                        applications.</p>
+                    <ul class="text-sm text-gray-600 mb-4 space-y-1">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-primary-500 text-xs mt-1 mr-2"></i>
+                            <span>Physical examinations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-primary-500 text-xs mt-1 mr-2"></i>
+                            <span>TB screening</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-primary-500 text-xs mt-1 mr-2"></i>
+                            <span>Blood tests</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div
+                    class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500 shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-primary-600 mb-4">
+                        <i class="fas fa-x-ray text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-800 mb-3">Diagnostics</h3>
+                    <p class="text-gray-600 mb-4">Advanced imaging and laboratory services for accurate diagnosis and
+                        treatment.</p>
+                    <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div
+                    class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500 shadow-md hover:shadow-xl transition duration-300">
+                    <div class="text-primary-600 mb-4">
+                        <i class="fas fa-pills text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary-800 mb-3">Pharmacy</h3>
+                    <p class="text-gray-600 mb-4">Full-service pharmacy with medications, health products and expert
+                        consultation.</p>
+                    <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                        Learn more <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="py-16 bg-primary-50" id="doctors">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary-800 mb-4">Our <span
+                        class="text-primary-500">Specialists</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Meet our team of highly qualified and experienced healthcare
+                    professionals.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Doctor 1 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="doc1lady.webp"
+                        alt="Dr. Lucy Wanjiru" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary-800 mb-1">Dr. Lucy Wanjiru</h3>
+                        <p class="text-primary-600 mb-4">Cardiologist</p>
+                        <p class="text-gray-600 mb-4">Board certified cardiologist with 15 years of experience in
+                            cardiac care.</p>
+                        <div class="flex space-x-4 text-primary-600">
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="doc1man.jpeg"
+                        alt="Dr. Michael Ochieng" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary-800 mb-1">Dr. Michael Ochieng</h3>
+                        <p class="text-primary-600 mb-4">Neurologist</p>
+                        <p class="text-gray-600 mb-4">Specializes in treating complex neurological disorders and
+                            conditions.</p>
+                        <div class="flex space-x-4 text-primary-600">
+                            
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="doc2lady.JPG"
+                        alt="Dr. Jasmin Cheptoo" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary-800 mb-1">Dr. Jasmin Cheptoo</h3>
+                        <p class="text-primary-600 mb-4">Pediatrician</p>
+                        <p class="text-gray-600 mb-4">Dedicated to providing compassionate care for infants, children
+                            and adolescents.</p>
+                        <div class="flex space-x-4 text-primary-600">
+                           
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor 4 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <img src="doc2man.jpeg"
+                        alt="Dr. Robert Wamalwa" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary-800 mb-1">Dr. Robert Wamalwa</h3>
+                        <p class="text-primary-600 mb-4">Orthopedic Surgeon</p>
+                        <p class="text-gray-600 mb-4">Expert in musculoskeletal system treatment with minimally invasive
+                            techniques.</p>
+                        <div class="flex space-x-4 text-primary-600">
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#"
+                    class="bg-primary-600 text-white px-8 py-3 rounded-rp font-bold hover:bg-primary-700 transition duration-300 inline-block">View
+                    All Doctors</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="py-16 bg-primary-50" id="facilities">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-primary-800 mb-4">Our <span
+                        class="text-primary-500">Facilities</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">State-of-the-art medical facilities equipped with the latest
+                    technology for accurate diagnosis and effective treatment.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Facility Card 1 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1579684453423-f84349ef60b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+                            alt="Emergency Department"
+                            class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary-900 to-transparent p-4">
+                            <h3 class="text-xl font-bold text-white">Emergency Department</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-rp mr-4">
+                                <i class="fas fa-ambulance text-2xl"></i>
+                            </div>
+                            <p class="text-gray-600">24/7 emergency care with rapid response teams and trauma
+                                specialists.</p>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Fully equipped trauma bays</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Dedicated pediatric emergency area</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Rapid diagnostic imaging</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                            View details <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Facility Card 2 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+                            alt="Diagnostic Center"
+                            class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary-900 to-transparent p-4">
+                            <h3 class="text-xl font-bold text-white">Diagnostic Center</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-rp mr-4">
+                                <i class="fas fa-x-ray text-2xl"></i>
+                            </div>
+                            <p class="text-gray-600">Advanced imaging and laboratory services for precise diagnostics.
+                            </p>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>3T MRI and 128-slice CT scanners</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Digital mammography</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Full-service pathology lab</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                            View details <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Facility Card 3 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581595219315-a187dd40c322?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+                            alt="Surgical Suites"
+                            class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary-900 to-transparent p-4">
+                            <h3 class="text-xl font-bold text-white">Surgical Suites</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-rp mr-4">
+                                <i class="fas fa-syringe text-2xl"></i>
+                            </div>
+                            <p class="text-gray-600">Modern operating rooms with advanced surgical technology.</p>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>10 fully-equipped ORs</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Robotic-assisted surgery</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Laminar airflow systems</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                            View details <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Facility Card 4 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+                            alt="Cardiac Care Unit"
+                            class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary-900 to-transparent p-4">
+                            <h3 class="text-xl font-bold text-white">Cardiac Care Unit</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-rp mr-4">
+                                <i class="fas fa-heartbeat text-2xl"></i>
+                            </div>
+                            <p class="text-gray-600">Comprehensive cardiac care with cutting-edge technology.</p>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>24/7 cardiac monitoring</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Hybrid catheterization lab</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Cardiac rehabilitation center</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                            View details <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Facility Card 5 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+                            alt="Maternity Ward"
+                            class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary-900 to-transparent p-4">
+                            <h3 class="text-xl font-bold text-white">Maternity Ward</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-rp mr-4">
+                                <i class="fas fa-baby text-2xl"></i>
+                            </div>
+                            <p class="text-gray-600">Comfortable, family-centered maternity care.</p>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Private labor/delivery/recovery rooms</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Level II NICU</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Lactation consultants</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                            View details <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Facility Card 6 -->
+                <div class="bg-white rounded-rp overflow-hidden shadow-md hover:shadow-xl transition duration-300">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=880&q=80"
+                            alt="Rehabilitation Center"
+                            class="w-full h-full object-cover transition duration-500 hover:scale-105">
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-primary-900 to-transparent p-4">
+                            <h3 class="text-xl font-bold text-white">Rehabilitation Center</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary-100 text-primary-600 p-3 rounded-rp mr-4">
+                                <i class="fas fa-wheelchair text-2xl"></i>
+                            </div>
+                            <p class="text-gray-600">Comprehensive physical therapy and rehabilitation services.</p>
+                        </div>
+                        <ul class="space-y-2 text-gray-600 mb-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Physical therapy gym</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Occupational therapy</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-primary-500 mt-1 mr-2"></i>
+                                <span>Speech therapy</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="text-primary-600 font-semibold hover:text-primary-800 flex items-center">
+                            View details <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#"
+                    class="bg-primary-600 text-white px-8 py-3 rounded-rp font-bold hover:bg-primary-700 transition duration-300 inline-block">
+                    <i class="fas fa-map-marker-alt mr-2"></i> View All Facilities
+                </a>
+            </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="py-16 bg-white" id="about">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center">
+                <!-- Image Column -->
+                <div class="lg:w-1/2 mb-12 lg:mb-0 lg:pr-12">
+                    <div class="relative">
+                        <img src="heroimage.jpeg"
+                            alt="MaxCare Healthcare Team" class="rounded-rp shadow-xl w-full">
+                        <div
+                            class="absolute -bottom-6 -right-6 bg-primary-600 text-white p-6 rounded-rp shadow-lg w-3/4">
+                            <div class="flex items-center">
+                                <div class="text-4xl font-bold mr-4">15+</div>
+                                <div class="text-sm">Years of Healthcare<br>Excellence</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Content Column -->
+                <div class="lg:w-1/2">
+                    <span class="text-primary-600 font-semibold">ABOUT MAXCARE</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary-800 mt-2 mb-6">Compassionate Care <span
+                            class="text-primary-500">Since 2008</span></h2>
+
+                    <p class="text-gray-600 mb-6">MaxCare Healthcare was founded with a simple mission: to provide
+                        exceptional medical care with compassion and integrity. What began as a single clinic has grown
+                        into a comprehensive healthcare network serving our community with pride.</p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <!-- Mission -->
+                        <div class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500">
+                            <div class="flex items-center mb-3">
+                                <div class="bg-primary-100 text-primary-600 p-2 rounded-full mr-4">
+                                    <i class="fas fa-bullseye"></i>
+                                </div>
+                                <h3 class="font-bold text-primary-800">Our Mission</h3>
+                            </div>
+                            <p class="text-gray-600">To deliver exceptional healthcare services through innovation,
+                                compassion, and clinical excellence.</p>
+                        </div>
+
+                        <!-- Vision -->
+                        <div class="bg-primary-50 rounded-rp p-6 border-l-4 border-primary-500">
+                            <div class="flex items-center mb-3">
+                                <div class="bg-primary-100 text-primary-600 p-2 rounded-full mr-4">
+                                    <i class="fas fa-eye"></i>
+                                </div>
+                                <h3 class="font-bold text-primary-800">Our Vision</h3>
+                            </div>
+                            <p class="text-gray-600">To be the most trusted healthcare provider in our region,
+                                transforming lives through medicine.</p>
+                        </div>
+                    </div>
+
+                    <!-- Key Points -->
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Board-certified physicians in all major specialties</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">State-of-the-art diagnostic and treatment facilities</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Patient-centered approach to care</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-primary-500 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Committed to continuous improvement and innovation</span>
+                        </li>
+                    </ul>
+
+                    <a href="#"
+                        class="bg-primary-600 text-white px-6 py-3 rounded-rp font-bold hover:bg-primary-700 transition duration-300 inline-flex items-center">
+                        <i class="fas fa-book-open mr-2"></i> Read Our Story
+                    </a>
+                </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="mt-16 bg-primary-700 text-white rounded-rp p-8 md:p-12">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-4">
+                        <div class="text-4xl font-bold mb-2">50+</div>
+                        <div class="text-primary-200">Specialists</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="text-4xl font-bold mb-2">200+</div>
+                        <div class="text-primary-200">Staff Members</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="text-4xl font-bold mb-2">10k+</div>
+                        <div class="text-primary-200">Patients Yearly</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="text-4xl font-bold mb-2">98%</div>
+                        <div class="text-primary-200">Patient Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leadership -->
+            <div class="mt-16">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-primary-800 mb-4">Meet Our <span
+                            class="text-primary-500">Leadership</span></h2>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Experienced professionals guiding our organization with
+                        vision and dedication.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Leader 1 -->
+                    <div class="bg-white rounded-rp shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
+                        <img src="doc1.jpeg"
+                            alt="Dr. Priya Patel" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary-800 mb-1">Dr. Mary Njoki</h3>
+                            <p class="text-primary-600 mb-4">Chief Medical Officer</p>
+                            <p class="text-gray-600 mb-4">Board-certified physician with 20+ years of clinical and
+                                administrative experience.</p>
+                            <div class="flex space-x-4 text-primary-600">
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leader 2 -->
+                    <div class="bg-white rounded-rp shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
+                        <img src="doc2.jpeg"
+                            alt="Michael Johnson" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary-800 mb-1">John Musyoki</h3>
+                            <p class="text-primary-600 mb-4">Chief Executive Officer</p>
+                            <p class="text-gray-600 mb-4">Healthcare executive with a track record of organizational
+                                growth and excellence.</p>
+                            <div class="flex space-x-4 text-primary-600">
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Leader 3 -->
+                    <div class="bg-white rounded-rp shadow-md hover:shadow-xl transition duration-300 overflow-hidden">
+                        <img src="doc3.jpeg"
+                            alt="Sarah Williams" class="w-full h-64 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary-800 mb-1">Mathias Kipruto</h3>
+                            <p class="text-primary-600 mb-4">Chief Nursing Officer</p>
+                            <p class="text-gray-600 mb-4">Dedicated to nursing excellence and patient-centered care
+                                delivery.</p>
+                            <div class="flex space-x-4 text-primary-600">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-primary-700 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Patient <span class="text-primary-200">Testimonials</span></h2>
+                <p class="text-primary-100 max-w-2xl mx-auto">Hear what our patients have to say about their experiences
+                    at MaxCare Healthcare.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-primary-800 rounded-rp p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="mb-6 italic">"The care I received at MaxCare was exceptional. Dr. Johnson took the time to
+                        explain everything and made me feel comfortable throughout my treatment."</p>
+                    <div class="flex items-center">
+                        <img src="patient1.jpeg" alt="christine L."
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">cnristine L.</h4>
+                            <p class="text-primary-300 text-sm">Cardiac Patient</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-primary-800 rounded-rp p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="mb-6 italic">"The neurology department is outstanding. Dr. Chen's expertise and the caring
+                        nursing staff made a difficult time much easier for our family."</p>
+                    <div class="flex items-center">
+                        <img src="patient3.jpeg" alt="David R."
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">David R.</h4>
+                            <p class="text-primary-300 text-sm">Neurology Patient</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-primary-800 rounded-rp p-6 shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="mb-6 italic">"From emergency care to follow-up visits, every experience at MaxCare has
+                        been professional and compassionate. Highly recommend their services."</p>
+                    <div class="flex items-center">
+                        <img src="patient2.jpeg" alt="Maria S."
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Maria S.</h4>
+                            <p class="text-primary-300 text-sm">Primary Care Patient</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- CTA Section with WhatsApp Button -->
+<section class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="bg-gradient-to-r from-primary-600 to-primary-800 rounded-rp p-8 md:p-12 text-white shadow-xl">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-2/3 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-4">Ready to Take Control of Your Health?</h2>
+                    <p class="text-primary-100 text-lg">
+                        Message us on WhatsApp to book an appointment with one of our specialists today.
+                    </p>
+                </div>
+                <div class="md:w-1/3 flex justify-center md:justify-end">
+                    <a href="https://wa.me/+254103409235?text=Hello%20MaxCare%20Healthcare,%20I%20would%20like%20to%20book%20an%20appointment.%20Please%20share%20available%20slots."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Chat with MaxCare Healthcare on WhatsApp"
+                       class="bg-white text-primary-700 px-8 py-4 rounded-rp font-bold hover:bg-primary-100 hover:scale-105 transform transition duration-300 text-center text-lg flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2 text-xl"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white pt-16 pb-8" id="footer">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <i class="fas fa-heartbeat text-3xl text-primary-300"></i>
+                        <h2 class="text-2xl font-bold">Max<span class="text-primary-300">Care</span></h2>
+                    </div>
+                    <p class="text-primary-300 mb-4">Compassionate care. Advanced medicine. Better outcomes.</p>
+                    <div class="flex space-x-4 text-primary-300">
+                       
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-primary-300 hover:text-white">Home</a></li>
+                        <li><a href="#about" class="text-primary-300 hover:text-white">About Us</a></li>
+                        <li><a href="#serices" class="text-primary-300 hover:text-white">Services</a></li>
+                        <li><a href="#doctors" class="text-primary-300 hover:text-white">Doctors</a></li>
+                        <li><a href="#" class="text-primary-300 hover:text-white">Appointments</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Services</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-primary-300 hover:text-white">Emergency Care</a></li>
+                        <li><a href="#" class="text-primary-300 hover:text-white">Primary Care</a></li>
+                        <li><a href="#" class="text-primary-300 hover:text-white">Cardiology</a></li>
+                        <li><a href="#" class="text-primary-300 hover:text-white">Neurology</a></li>
+                        <li><a href="#" class="text-primary-300 hover:text-white">Diagnostics</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-6">Contact Us</h3>
+                    <ul class="space-y-3 text-primary-300">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                            <span>Kenya</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3"></i>
+                            <span>+254103409235</span>
+                        </li>
+                         <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3"></i>
+                            <span>+254202600555</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>sajili1227@gmail.com</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-clock mr-3"></i>
+                            <span>24/7 Emergency Services</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-primary-300 mb-4 md:mb-0">© 2025 MaxCare Healthcare. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-primary-300 hover:text-white">Privacy Policy</a>
+                    <a href="#" class="text-primary-300 hover:text-white">Terms of Service</a>
+                    <a href="#" class="text-primary-300 hover:text-white">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
