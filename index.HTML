@@ -35,32 +35,77 @@
 </head>
 
 <body class="font-sans bg-gray-50">
-    <!-- Header -->
-    <header class="bg-gradient-to-r from-primary-700 to-primary-900 text-white shadow-lg">
-        <div class="container mx-auto px-4 py-4">
-            <div class="flex justify-between items-center">
-                <div class="flex items-center space-x-2">
-                    <i class="fas fa-heartbeat text-3xl text-primary-300"></i>
-                    <h1 class="text-2xl font-bold">Max<span class="text-primary-300">Care</span></h1>
-                </div>
-
-                <nav class="hidden md:block">
-                    <ul class="flex space-x-8">
-                        <li><a href="#" class="hover:text-primary-300 font-medium">Home</a></li>
-                        <li><a href="#services" class="hover:text-primary-300 font-medium">Services</a></li>
-                        <li><a href="#doctors" class="hover:text-primary-300 font-medium">Doctors</a></li>
-                        <li><a href="#facilities" class="hover:text-primary-300 font-medium">Facilities</a></li>
-                        <li><a href="#about" class="hover:text-primary-300 font-medium">About</a></li>
-                        <li><a href="#footer" class="hover:text-primary-300 font-medium">Contact</a></li>
-                    </ul>
-                </nav>
-
-                <button class="md:hidden text-2xl">
-                    <i class="fas fa-bars"></i>
-                </button>
+    <!-- Header with Mobile Menu -->
+<header class="bg-gradient-to-r from-primary-700 to-primary-900 text-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-4">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fas fa-heartbeat text-3xl text-primary-300"></i>
+                <h1 class="text-2xl font-bold">Max<span class="text-primary-300">Care</span></h1>
             </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8">
+                    <li><a href="#" class="hover:text-primary-300 font-medium">Home</a></li>
+                    <li><a href="#services" class="hover:text-primary-300 font-medium">Services</a></li>
+                    <li><a href="#doctors" class="hover:text-primary-300 font-medium">Doctors</a></li>
+                    <li><a href="#facilities" class="hover:text-primary-300 font-medium">Facilities</a></li>
+                    <li><a href="#about" class="hover:text-primary-300 font-medium">About</a></li>
+                    <li><a href="#footer" class="hover:text-primary-300 font-medium">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden text-2xl focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
-    </header>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+            <ul class="space-y-4">
+                <li><a href="#" class="block hover:text-primary-300 font-medium py-2">Home</a></li>
+                <li><a href="#services" class="block hover:text-primary-300 font-medium py-2">Services</a></li>
+                <li><a href="#doctors" class="block hover:text-primary-300 font-medium py-2">Doctors</a></li>
+                <li><a href="#facilities" class="block hover:text-primary-300 font-medium py-2">Facilities</a></li>
+                <li><a href="#about" class="block hover:text-primary-300 font-medium py-2">About</a></li>
+                <li><a href="#footer" class="block hover:text-primary-300 font-medium py-2">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</header>
+
+<script>
+    // Toggle mobile menu
+    document.getElementById('mobile-menu-button').addEventListener('click', function() {
+        const menu = document.getElementById('mobile-menu');
+        const icon = this.querySelector('i');
+        
+        // Toggle menu visibility
+        menu.classList.toggle('hidden');
+        
+        // Change icon between bars and times
+        if (menu.classList.contains('hidden')) {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        } else {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+        }
+    });
+
+    // Close menu when clicking a link (optional)
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+        link.addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.add('hidden');
+            document.getElementById('mobile-menu-button').querySelector('i').classList.remove('fa-times');
+            document.getElementById('mobile-menu-button').querySelector('i').classList.add('fa-bars');
+        });
+    });
+</script>
+
+
 
     <!-- Hero Section -->
     <section class="bg-primary-600 text-white">
@@ -71,10 +116,14 @@
                 <p class="text-xl mb-8 text-primary-100">Compassionate care combined with cutting-edge technology for
                     better health outcomes.</p>
                 <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
-                    <a href="#"
-                        class="bg-white text-primary-700 px-6 py-3 rounded-rp font-bold hover:bg-primary-100 transition duration-300 text-center">Book
-                        Appointment</a>
-                    <a href="#"
+                    <a href="https://wa.me/+254103409235?text=Hello%20MaxCare%20Healthcare,%20I%20would%20like%20to%20book%20an%20appointment.%20Please%20share%20available%20slots."
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Chat with MaxCare Healthcare on WhatsApp"
+                       class="bg-white text-primary-700 px-8 py-4 rounded-rp font-bold hover:bg-primary-100 hover:scale-105 transform transition duration-300 text-center text-lg flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2 text-xl"></i> Book Appointment
+                    </a>
+                    <a href="#services"
                         class="border-2 border-white text-white px-6 py-3 rounded-rp font-bold hover:bg-white hover:text-primary-700 transition duration-300 text-center">Our
                         Services</a>
                 </div>
